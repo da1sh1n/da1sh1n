@@ -50,12 +50,5 @@
       <img src="https://img.shields.io/badge/ZMK-555"/>
     </td>
   </tr>
-  <tr>
-    <td><a href="https://github.com/da1sh1n/git_rust"><b>git_rust</b></a></td>
-    <td>Reimplementing core Git functionality from scratch</td>
-    <td>
-      <img src="https://img.shields.io/badge/Rust-B7410E?logo=rust&logoColor=white"/>
-    </td>
-  </tr>
 </table>
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:16213e,100:1a1a2e&height=80&section=footer"/>
